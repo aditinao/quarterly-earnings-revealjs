@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quarterly Earnings – RevealJS</title>
+
+  <!-- RevealJS core -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+
+  <!-- Code highlighting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+</head>
+
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- SLIDE 1: Title -->
+    <section>
+      <h1>Quarterly Earnings Report</h1>
+      <h3>Interactive Web Presentation</h3>
+      <p>Technical Consultant – Major Financial Institution</p>
+      <p>Email: <strong>23f2003906@ds.study.iitm.ac.in</strong></p>
+
+      <aside class="notes">
+        Introduce yourself and explain this is an interactive
+        web-based earnings presentation built using RevealJS.
+      </aside>
+    </section>
+
+    <!-- SLIDE 2: MARKDOWN SLIDE -->
+    <section data-markdown>
+      <textarea data-template>
+## Revenue Overview (Markdown Slide)
+
+- **Q1 Revenue:** $120M  
+- **Q2 Revenue:** $135M  
+- **Q3 Revenue:** $150M  
+- **Q4 Revenue (Projected):** $165M  
+
+---
+
+### Key Observations
+- Consistent quarter-on-quarter growth
+- Digital product expansion
+- Cautious outlook due to macro conditions
+
+Contact: 23f2003906@ds.study.iitm.ac.in
+      </textarea>
+    </section>
+
+    <!-- SLIDE 3: FRAGMENTS (ANIMATION) -->
+    <section>
+      <h2>Key Financial Highlights</h2>
+      <ul>
+        <li class="fragment">Revenue Growth: +10% QoQ</li>
+        <li class="fragment">Net Margin Improvement: +2.5%</li>
+        <li class="fragment fade-up">Operating Cost Reduction: 8%</li>
+        <li class="fragment fade-up">Digital Revenue Share: 42%</li>
+      </ul>
+
+      <aside class="notes">
+        Pause on each bullet point and explain the business impact.
+      </aside>
+    </section>
+
+    <!-- SLIDE 4: CODE WITH SYNTAX HIGHLIGHTING -->
+    <section>
+      <h2>Revenue Analysis – Python</h2>
+      <pre><code class="language-python">
+import pandas as pd
+
+data = pd.read_csv("quarterly_revenue.csv")
+data["qoq_growth"] = data["revenue"].pct_change() * 100
+
+print(data)
+      </code></pre>
+
+      <aside class="notes">
+        This code demonstrates a simplified analytics pipeline
+        used to calculate quarter-on-quarter revenue growth.
+      </aside>
+    </section>
+
+    <!-- SLIDE 5: MATH FORMULA -->
+    <section>
+      <h2>Valuation Formula (DCF)</h2>
+
+      \[
+      PV = \sum_{t=1}^{T} \frac{CF_t}{(1+r)^t}
+      \]
+
+      <p class="fragment">
+        PV = present value, CF = cash flow, r = discount rate
+      </p>
+
+      <aside class="notes">
+        Explain how future cash flows are discounted
+        to determine present valuation.
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<!-- RevealJS scripts -->
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+
+<script>
+  Reveal.initialize({
+    controls: true,
+    progress: true,
+    slideNumber: true,
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ]
+  });
+</script>
+
+</body>
+</html>
